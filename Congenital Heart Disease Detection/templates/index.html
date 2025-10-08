@@ -1,0 +1,115 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Botnet Attack Classification</title>
+</head>
+<body>
+    <h1>Upload CSV /Excel File for Classification</h1>
+    <form action="/" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <button type="submit">Upload & Predict</button>
+    </form>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Botnet Attack Classification</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: 
+                linear-gradient(rgba(30, 60, 114, 0.5), rgba(42, 82, 152, 0.5)),
+                url('https://as2.ftcdn.net/jpg/01/42/61/21/1000_F_142612100_AbrwL473eI2avMCbKrvLjwKXGMC1kNmk.jpg');
+            background-size: 110% auto; /* Slight zoom */
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            backdrop-filter: blur(8px);
+            max-width: 400px;
+            width: 90%;
+        }
+
+        h1 {
+            margin-bottom: 24px;
+            font-size: 1.8em;
+            color: #fff;
+        }
+
+        input[type="file"] {
+            padding: 10px;
+            background: #fff;
+            border-radius: 8px;
+            border: none;
+            width: 100%;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+
+        #file-name {
+            margin-bottom: 20px;
+            font-size: 0.9em;
+            color: #e0e0e0;
+        }
+
+        button {
+            padding: 12px 24px;
+            background-color: #00b894;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #019875;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Congenital Heart Disease Detection</h1>
+        <form action="/" method="post" enctype="multipart/form-data">
+            <input type="file" name="file" id="file-input" required>
+            <div id="file-name">No file selected</div>
+            <button type="submit">Upload & Predict</button>
+        </form>
+    </div>
+
+    <script>
+        const fileInput = document.getElementById('file-input');
+        const fileNameDisplay = document.getElementById('file-name');
+
+        fileInput.addEventListener('change', function () {
+            if (fileInput.files.length > 0) {
+                fileNameDisplay.textContent = fileInput.files[0].name;
+            } else {
+                fileNameDisplay.textContent = "No file selected";
+            }
+        });
+    </script>
+</body>
+</html>
